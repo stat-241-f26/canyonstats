@@ -1,3 +1,5 @@
+
+
 function1 <- function() {
   a <- "Anova"
   
@@ -10,21 +12,15 @@ function1 <- function() {
 
 function1()
 
-EasyAnova <- function() {
-  cat("Confused about something? You can run the function 'HowToAnova()' for an explaination!")
-  aov(dependent.var ~ independent.var, dataset.name)
-}
 
+#I'm kinda just using this as scratch paper I hope thats alr :)
 
 #first functions for "how to" are here 
 #to see how these look try running in a quarto doc :) --> use \n to create a totally new 
 #line so text is more readable 
 
-HowToAnova <- function()  {
-  cat("An Analysis of Variance, or ANOVA, is a statistical method used to compare means between three or more groups to test if the difference between groups is meaningful.\n", sep = "\n")
-  cat("To use an Anova, first consider what your categorical and numeric variables are. This will help you understand how to use the function")
-  cat("We will walk you through the steps of using an Anova!")
-}
+
+
 
 HowToTukeysHSD <- function () {
   cat("plotting...blah blah blah")
