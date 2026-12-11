@@ -34,16 +34,6 @@ HowToPlot <- function () {
 }
 
 
-HowToConfidenceInterval <- function () {
-  cat("Confidence Intervals...blah blah blah")
-  cat("more explaination...")
-}
-
-
-HowToStandardDeviation <- function () {
-  cat("The standard deviation is......blah blah blah")
-  cat("more explaination...")
-}
 
 
 
