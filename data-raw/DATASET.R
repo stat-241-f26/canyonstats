@@ -3,7 +3,8 @@
 
 
 #read in pop count data...already in long format!
-pop_count <- readr::read_csv("data-raw/F26 Population Counts - ForJMP - F26 Population Counts ForJMP.csv")
+pop_count <- readr::read_csv("data-raw/F26 Population Counts - ForJMP - F26 Population Counts ForJMP.csv") |> 
+  dplyr::rename(Number_of_Fish = `Number of Fish`)
 
 #read in mark recap data
 mark_recap <- readr::read_csv("data-raw/F26_Mark Recap Class totals by day - Friday - F26_Mark Recap Class totals by day - Friday.csv")
