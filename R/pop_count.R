@@ -27,3 +27,5 @@ histogram <- function(data, x, ...){
     ggplot2::geom_histogram()
 }
 histogram(pop_count, `Number of Fish`)
+
+histogram(pop_count, Number_of_Fish)
