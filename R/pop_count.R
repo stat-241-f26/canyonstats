@@ -22,10 +22,9 @@ ggplot2::ggplot(data = pop_count, mapping = ggplot2::aes(x = `Location`, y = `Nu
 
 
 histogram <- function(data, x, ...){
-  
+   
   ggplot2::ggplot(data = data, mapping = ggplot2::aes(x = {{ x }})) +
     ggplot2::geom_histogram()
 }
-histogram(pop_count, `Number of Fish`)
 
 histogram(pop_count, Number_of_Fish)
