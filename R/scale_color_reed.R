@@ -39,14 +39,15 @@ palette_gen <- function(palette = "main", direction = 1) {
 #'the data
 #'
 #' @returns
+#' @details this function was adapted from code by Megan Hall(https://meghan.rbind.io/blog/2022-10-11-creating-custom-color-palettes-with-ggplot2/)
 #' @export
 #'
 #' @examples
 scale_colour_reed <- function(palette = "main", direction = 1, ...) {
   
   ggplot2::discrete_scale(
-    "colour", "reed",
-    palette_gen(palette, direction),
+    aesthetics = "colour", 
+    palette = palette_gen(palette, direction),
     ...
   )
 }
