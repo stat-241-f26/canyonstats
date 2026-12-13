@@ -2,6 +2,13 @@
 title: "colorpalettepractice"
 format: html
 ---
+
+```{r}
+EasyAnova(Number_of_Fish, Location, pop_count)
+
+
+```
+
 ```{r}
 
 reed_color <- function(...) {

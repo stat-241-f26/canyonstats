@@ -6,42 +6,46 @@
 #'
 #' @examples
 
-##so actually there are problems with this and it is being grumpy, so I'm not going to finish it Rn. Theres like 
-## more complex things I need to do to make it work idk. 
- 
-#EasyAnova <- function() {
-#  cat("Confused about something? You can run the function 'HowToAnova()' for an explaination!")
-#  aov(dependent.var ~ independent.var, dataset.name)
-#}
-
 
 EasyAnova <- function(dependent.var, independent.var, dataset.name) {
-  cat("Confused about something? You can run the function 'HowToAnova()' for an explaination!")
+  cat("Confused about something? You can run the function\n",
+  "HowToAnova()\n", 
+  "This function will print an explaination of how to use the code.", 
+  "If you want to know more about how an ANOVA works mathematically, or guidance for how to interpret your results, run\n", 
+  "ExplainAnova()", 
+  "   \n", sep = "\n")
   
-  dependent.var.name <- dataset.name |> 
-    dplyr::select({{dependent.var}}) |>
-    base::colnames()
   
-  independent.var.name <- dataset.name |> 
-    dplyr::select({{independent.var}}) |>
-    base::colnames()
+  #determine if variables are of the correct class
+ 
+  x_class <- dataset.name |>
+    dplyr::pull({{dependent.var}})
+  if(!is.numeric(x_class)) {
+  stop('The variable you have provided is not numeric, please provide a numeric variable')
+  }
   
-  #determine if variables are numeric (dependent var must be numeric) 
-  #independent vars must be factors or characters
-  
-  # x_class <- dataset.name |>
-  #   dplyr::pull({{dependent.var}})
-  #   is.numeric() 
-  # stopifnot(x_class)
-  # message("The variable you have provided is not numeric, please provide a numeric variable")
-  # 
-  # y_class <- dataset.name |>
-  #   dplyr::pull({{independent.var}})
-  #   stopifnot(is.character(y_class) || is.factor(y_class))
-  # message("The variable you have provided is not categorical (aka a character or factor) please provide a categorical variable!")
+  y_class <- dataset.name |>
+    dplyr::pull({{independent.var}})
+  if(!is.character(y_class)&&!is.factor(y_class)) {
+  stop('The variable you have provided is not categorical (aka a character or factor) please provide a categorical variable!')
+  }
 
-   ###problems :(
-aov(formula(paste(dependent.var.name, "~", independent.var.name)), data = dataset.name)
-}
+# turns the column names from objects into strings? I guess. Lowkey, Idk!
+  
+    dependent.var.name <- dataset.name |> 
+      dplyr::select({{dependent.var}}) |>
+      base::colnames()
+    
+    independent.var.name <- dataset.name |> 
+      dplyr::select({{independent.var}}) |>
+      base::colnames()
+    
+model <- aov(formula(paste(dependent.var.name, "~", independent.var.name)), data = dataset.name) 
 
-EasyAnova(Number_of_Fish, Location, pop_count)
+summary(model)
+
+} 
+
+
+
+
