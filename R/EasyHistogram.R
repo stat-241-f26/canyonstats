@@ -10,7 +10,7 @@
 #' @export
 #'
 #' @examples
-#' histogram(pop_count, Number_of_Fish, Location, Species)
+#' EasyHistogram(pop_count, Number_of_Fish, Location, Species)
 EasyHistogram <- function(data, x, facet_by1, facet_by2,...){
   
   ggplot2::ggplot(data = data, mapping = ggplot2::aes(x = {{ x }})) +

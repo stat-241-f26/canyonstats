@@ -22,5 +22,5 @@ faceted histogram
 Title EasyHistogram
 }
 \examples{
-histogram(pop_count, Number_of_Fish, Location, Species)
+EasyHistogram(pop_count, Number_of_Fish, Location, Species)
 }
