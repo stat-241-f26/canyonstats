@@ -1,4 +1,6 @@
-#' Title
+#' Create a scatterplot of data 
+#' 
+#' This function allows users to create a scatterplot of 
 #' @param dataset.name should be the name of the dataset you will be using
 #' @param x expects a quantitative variable 
 #' @param y expects a quantitative variable

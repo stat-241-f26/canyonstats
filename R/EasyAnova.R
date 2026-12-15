@@ -1,11 +1,13 @@
 
-#' A function to guide new users in how to use an Anova, with built in suggestions and directions to other useful functions
+#' A function to guide new users in how to use an Anova
+#' 
+#' This function performs an Anova on the data provided, with easy examples and easy directions the user can follow to find more information about how to use the function.
 #'
 #' @param dependent.var is the dependent variable. It must be numeric.
 #' @param independent.var is the independent variable, it must be a character or a factor. These would be the levels your treatment, for example, "lake" versus "pond" for location.
-#' @param dataset.name is the name of the data set you are using
+#' @param dataset.name is the name of the data set you are using.
 #' 
-#' @returns the summary table for the model the Anova was performed on 
+#' @returns the summary table of the anova, and comments directing the user to a function that will output a step by step guide to coding the Anova, and interpreting it
 #' @export
 #' 
 #'
@@ -16,9 +18,11 @@ EasyAnova <- function(dependent.var, independent.var, dataset.name) {
   cat("Confused about something? You can run the function\n",
   "HowToAnova()\n", 
   "This function will print an explaination of how to use the code.", 
-  "If you want to know more about how an ANOVA works mathematically, or guidance for how to interpret your results, run\n", 
-  "ExplainAnova()", 
-  "   \n", sep = "\n")
+  "If you want to know more about how an ANOVA works mathematically, and guidence", 
+  "on how to interpret your results, run:\n", 
+  "ExplainAnova()\n", 
+  "If you want to know more about how to use the code and need guidance, run:\n",
+  "HowToAnova()\n", sep = "\n")
   
   
   #determine if variables are of the correct class
