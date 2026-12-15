@@ -1,4 +1,4 @@
-#' EasyBar creates a bar chart of the variables you provide 
+#' EasyBar
 #' 
 #' EasyBar creates a bar chart of a categorical variable with two or more groups, and a quantitative variable, and can also be faceted by another variable. The function also provides text explanations of function inputs and functionality.
 #'
@@ -6,7 +6,7 @@
 #' @param x categorical variable with two or more groups
 #' @param y quantitative response variable
 #' @param facet1 quantitative variable you would like to group by 
-#' @param ... 
+#' @param ... additional inputs
 #'
 #' @returns a bar plot which displays 
 #' @export

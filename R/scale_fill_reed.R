@@ -51,9 +51,9 @@ palette_gen <- function(palette = "main", direction = 1) {
     }
   }
 }
-#' Scale_fill_reed
+#' scale_fill_reed
 #'
-#'A color palette inspired by the Reed canyon that can be manually added for ggplot2 functions
+#' A color palette inspired by the Reed canyon that can be manually added for ggplot2 functions
 #'
 #' @param palette argument which determines whether the function will use all colors in the palette, or a subset of two colors. The two available color palettes are "main" (all colors), and "highlight" (only purple and green)
 #'@param direction value which controls the order in which colors are mapped to

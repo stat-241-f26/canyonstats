@@ -6,10 +6,11 @@
 #' @param x quantitative variable you would like to see the distribution of 
 #' @param facet_by1 categorical variable you would like to group by
 #' @param facet_by2 second categorical variable you would like to group by 
-#' @param ... 
+#' @param ... additional inputs
 #'
 #' @returns faceted histogram
-#'
+#' @export
+#' 
 #' @examples EasyHistogram(pop_count, Number_of_Fish, Location, Species)
 
 EasyHistogram <- function(dataset.name, x, facet_by1, facet_by2,...){
