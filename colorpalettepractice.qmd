@@ -4,10 +4,12 @@ format: html
 ---
 
 ```{r}
-HowToAnova()
-
+HowToStandardDeviation()
 
 ```
+
+
+
 
 ```{r}
 

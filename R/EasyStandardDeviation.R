@@ -1,5 +1,5 @@
-#' Title
-#' @param data must be the name of your dataset
+#' EasyStandardDeviation
+#' @param dataset.name must be the name of your dataset
 #' @param categorical.var must be a categorical variable by which you would like to group your data
 #' @param numeric.var must be a numeric variable which you would like to calculate the standard deviation of
 #' @param na.rm expects either 'TRUE' or 'FALSE'
@@ -7,19 +7,18 @@
 #' @returns standard deviation of one or more groups 
 #' @export
 #'
-#' @examples
-#' EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
+#' @examples EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
 #' 
-EasyStandardDeviation <- function (data, categorical.var, numeric.var, na.rm) {
+EasyStandardDeviation <- function (dataset.name, categorical.var, numeric.var, na.rm) {
   cat("Need help? You can run the code:\n",
       "HowToStandardDeviation()\n",
       "Running this will give you more information on how to use this code, and a brief guide to what standard deviation is, and how it works!", sep = "\n")
   
-  cat_col <- data|>
+  cat_col <- dataset.name|>
     dplyr::pull({{ categorical.var }})
   stopifnot(is.factor(cat_col) || is.character(cat_col)) 
   
-  num_col <- data|>
+  num_col <- dataset.name|>
     dplyr::pull({{ numeric.var }})|>
     is.numeric() 
   stopifnot(num_col)

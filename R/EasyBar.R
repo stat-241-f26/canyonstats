@@ -9,9 +9,32 @@
 #' @returns a bar plot which displays 
 #' @export
 #'
-#' @examples EasyBarchart(pop_count, Species, Number_of_Fish, Location)
-EasyBarchart <- function(data, x, y, facet1, ...) {
-  ggplot2::ggplot(data = data, mapping = ggplot2::aes(x = {{x}}, y = {{y}}, fill = {{x}})) +
+#' @examples EasyBar(pop_count, Species, Number_of_Fish, Location)
+#'
+EasyBar <- function(dataset.name, x, y, facet1, ...) {
+  cat("This function creates a barchart. It expects a categorical variable for the x input, and a", 
+      "numeric input for the y. The input for\n", 
+      "facet1\n", 
+      "will separate the graph by the variable you input. For example, if you were to create",
+      "a barchart using the following code, it would generate two graphs with identical X", 
+      "and Y axis, but separated by location\n", 
+      "EasyBarchart(pop_count, Species, Number_of_Fish, Location)\n",
+      "Try running the code for an example!", sep = "\n")
+  
+  x_class <- dataset.name |>
+    dplyr::pull({{x}})
+  if(!is.character(x_class)&&!is.factor(x_class)) {
+    stop('The variable you have provided is not categorical (aka a character or factor) please provide a categorical variable!')
+  }
+  
+  
+  y_class <- dataset.name |>
+    dplyr::pull({{y}})
+  if(!is.numeric(y_class)) {
+    stop('The variable you have provided is not numeric, please provide a numeric variable')
+  }
+  
+  ggplot2::ggplot(data = dataset.name, mapping = ggplot2::aes(x = {{x}}, y = {{y}}, fill = {{x}})) +
     ggplot2::geom_col() + 
     ggplot2::facet_wrap(ggplot2::vars({{facet1}})) + 
     ggplot2::theme_bw() + 
