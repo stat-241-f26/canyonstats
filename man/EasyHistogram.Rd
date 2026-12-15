@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyHistogram.R
 \name{EasyHistogram}
 \alias{EasyHistogram}
-\title{EasyHistogram creates a histogram of the variables you provide.}
+\title{EasyHistogram}
 \usage{
 EasyHistogram(dataset.name, x, facet_by1, facet_by2, ...)
 }
