@@ -1,13 +1,23 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# pkgDemo
+# (Package Name)
 
 <!-- badges: start -->
 
 <!-- badges: end -->
 
-The goal of pkgDemo is to …
+The goal of (package name) is to provide an approachable introduction R
+Studio and statistical methods in biology. It is modeled after Reed’s
+Biology 101 course, with the hope of helping students experience a
+streamlined transition from using the software JMP to proficiency in R.
+It uses simplified functions to perform initial data exploration, as
+well as learn how to apply ANOVA and standard deviation functions. Since
+the package is inspired by the Reed biology experience, it includes data
+collected by Bio 101 students on Stickleback populations and an
+Inaturalist-sourced dataset on geese. Plots made using this package can
+be personalized with a Reed Canyon inspired color palette, with hex
+codes extracted from images of the canyon.
 
 ## Installation
 

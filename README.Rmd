@@ -34,7 +34,7 @@ pak::pak("stat-241-f26/rPkgGrp1")
 This is a basic example which shows you how to solve a common problem:
 
 ```{r example}
-library(pkgDemo)
+
 ## basic example code
 ```
 
