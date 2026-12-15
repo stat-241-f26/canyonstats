@@ -2,10 +2,18 @@
 % Please edit documentation in R/HowToStandardDeviation.R
 \name{HowToStandardDeviation}
 \alias{HowToStandardDeviation}
-\title{Title}
+\title{HowToStandardDeviation}
 \usage{
 HowToStandardDeviation()
 }
+\value{
+an explanation of how to use the code provided, and what standard deviation means. There are no inputs for this function.
+}
 \description{
-Title
+HowToStandardDeviation
+}
+\examples{
+HowToStandardDeviation() 
+
+
 }

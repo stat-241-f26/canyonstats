@@ -2,12 +2,12 @@
 % Please edit documentation in R/EasyHistogram.R
 \name{EasyHistogram}
 \alias{EasyHistogram}
-\title{Title EasyHistogram}
+\title{EasyHistogram creates a histogram of the variables you provide.}
 \usage{
-EasyHistogram(data, x, facet_by1, facet_by2, ...)
+EasyHistogram(dataset.name, x, facet_by1, facet_by2, ...)
 }
 \arguments{
-\item{data}{name of the dataset used in the function}
+\item{dataset.name}{name of the data set used in the function}
 
 \item{x}{quantitative variable you would like to see the distribution of}
 
@@ -19,7 +19,7 @@ EasyHistogram(data, x, facet_by1, facet_by2, ...)
 faceted histogram
 }
 \description{
-Title EasyHistogram
+This function creates a histogram of a quantitative variable. It can also be faceted by other categorical variables.
 }
 \examples{
 EasyHistogram(pop_count, Number_of_Fish, Location, Species)

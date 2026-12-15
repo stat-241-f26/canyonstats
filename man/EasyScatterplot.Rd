@@ -2,10 +2,25 @@
 % Please edit documentation in R/EasyScatterplot.R
 \name{EasyScatterplot}
 \alias{EasyScatterplot}
-\title{Title}
+\title{Create a scatterplot of data}
 \usage{
-EasyScatterplot(data, x, y)
+EasyScatterplot(dataset.name, x, y, color.by)
+}
+\arguments{
+\item{dataset.name}{should be the name of the dataset you will be using}
+
+\item{x}{expects a quantitative variable}
+
+\item{y}{expects a quantitative variable}
+
+\item{color.by}{expects a categorical variable}
+}
+\value{
+a scatter plot of the data with points colored by a categorical variable
 }
 \description{
-Title
+This function allows users to create a scatterplot of
+}
+\examples{
+EasyScatterplot(Goose_data, longitude, latitude, species_guess)
 }

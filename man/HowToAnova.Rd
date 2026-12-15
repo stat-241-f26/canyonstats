@@ -2,18 +2,19 @@
 % Please edit documentation in R/HowToAnova.R
 \name{HowToAnova}
 \alias{HowToAnova}
-\title{Get an easy explanation of what an Anova is, how it works, and how to use the code in R.}
+\title{Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function}
 \usage{
 HowToAnova()
 }
 \value{
-an explanation of an Anova, with a step by step guide to how to code an Anova.
+a step by step guide to how to code an Anova.
 }
 \description{
-Get an easy explanation of what an Anova is, how it works, and how to use the code in R.
+Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function
 }
 \examples{
-# example code 
 HowToAnova()
+
+
 
 }

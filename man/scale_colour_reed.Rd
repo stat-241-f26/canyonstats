@@ -23,3 +23,10 @@ Scale for manually adding outline colors to ggplot
 \details{
 this function was adapted from code by Megan Hall(https://meghan.rbind.io/blog/2022-10-11-creating-custom-color-palettes-with-ggplot2/)
 }
+\examples{
+pop_count |> ggplot2::ggplot(ggplot2::aes(x = , y = `Number of Fish`, fill = Location )) +
+ggplot2::geom_point() +
+scale_fill_reed(palette = "highlight", direction = 1) + 
+ggplot2::labs(title = "The count of each species of fish") +
+ggplot2::theme_bw()
+}

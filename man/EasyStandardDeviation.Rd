@@ -2,10 +2,26 @@
 % Please edit documentation in R/EasyStandardDeviation.R
 \name{EasyStandardDeviation}
 \alias{EasyStandardDeviation}
-\title{Title}
+\title{EasyStandardDeviation}
 \usage{
-EasyStandardDeviation(data, categorical.var, numeric.var, na.rm)
+EasyStandardDeviation(dataset.name, categorical.var, numeric.var, na.rm)
+}
+\arguments{
+\item{dataset.name}{must be the name of your dataset}
+
+\item{categorical.var}{must be a categorical variable by which you would like to group your data}
+
+\item{numeric.var}{must be a numeric variable which you would like to calculate the standard deviation of}
+
+\item{na.rm}{expects either 'TRUE' or 'FALSE'}
+}
+\value{
+standard deviation of one or more groups
 }
 \description{
-Title
+EasyStandardDeviation
+}
+\examples{
+EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
+
 }

@@ -1,13 +1,15 @@
 #' EasyPopEstimate
+#' 
+#' This function uses the formula marked*captured/recaptured to estimate the population size based on total observations in each type of sample.  
 #'
 #' @param marked Name of column with number of organisms marked
 #' @param captured Name of column with number of organisms captured
 #' @param recaptured Name of column with number of organisms recaptured
 #' @param dataset.name Name of dataset used
 #'
-#' @returns A population estimate which is an output of the equation mc/r
+#' @returns Returns a numerical population estimate 
+#' 
 #' @export
-#'
 #' @examples EasyPopEstimate(marked = Marked, captured = Captured, recaptured = Recaptured, dataset.name = mark_recap)
 EasyPopEstimate <- function(marked, captured, recaptured, dataset.name) {
   cat("Confused about something? You can run the function\n",
@@ -38,5 +40,4 @@ EasyPopEstimate <- function(marked, captured, recaptured, dataset.name) {
   return(population_estimate)
 } 
 
-EasyPopEstimate(marked = Marked, captured = Captured, recaptured = Recaptured, dataset.name = mark_recap)
 

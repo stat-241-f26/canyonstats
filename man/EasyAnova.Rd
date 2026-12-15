@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyAnova.R
 \name{EasyAnova}
 \alias{EasyAnova}
-\title{A function to guide new users in how to use an Anova, with built in suggestions and directions to other useful functions}
+\title{A function to guide new users in how to use an Anova}
 \usage{
 EasyAnova(dependent.var, independent.var, dataset.name)
 }
@@ -11,13 +11,13 @@ EasyAnova(dependent.var, independent.var, dataset.name)
 
 \item{independent.var}{is the independent variable, it must be a character or a factor. These would be the levels your treatment, for example, "lake" versus "pond" for location.}
 
-\item{dataset.name}{is the name of the data set you are using}
+\item{dataset.name}{is the name of the data set you are using.}
 }
 \value{
-the summary table for the model the Anova was performed on
+the summary table of the anova, and comments directing the user to a function that will output a step by step guide to coding the Anova, and interpreting it
 }
 \description{
-A function to guide new users in how to use an Anova, with built in suggestions and directions to other useful functions
+This function performs an Anova on the data provided, with easy examples and easy directions the user can follow to find more information about how to use the function.
 }
 \examples{
 EasyAnova(Number_of_Fish, Location, pop_count)

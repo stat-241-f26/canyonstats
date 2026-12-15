@@ -2,7 +2,9 @@
 % Please edit documentation in R/scale_color_reed.R
 \name{palette_gen}
 \alias{palette_gen}
-\title{Scale for manually adding outline colors to ggplot}
+\title{Helper function for manually adding outline colors to ggplot. This function
+unlists colors and enables the secondary function to reverse the direction of
+the color order when mapping to variables in plots.}
 \usage{
 palette_gen(palette = "main", direction = 1)
 }
@@ -15,5 +17,7 @@ which is named "highlight"}
 the data}
 }
 \description{
-Scale for manually adding outline colors to ggplot
+Helper function for manually adding outline colors to ggplot. This function
+unlists colors and enables the secondary function to reverse the direction of
+the color order when mapping to variables in plots.
 }

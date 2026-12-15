@@ -6,6 +6,13 @@
 \usage{
 ExplainAnova()
 }
+\value{
+an explanation of how to interpret the results of an ANOVA, and assumptions that must be checked before deciding to use an ANOVA
+}
 \description{
 Title
+}
+\examples{
+ExplainAnova() There are no inputs for this function. 
+
 }
