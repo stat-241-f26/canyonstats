@@ -1,17 +1,26 @@
 
 
-#' Get an easy explanation of what an Anova is, how it works, and how to use the code in R.
+#' Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function
 #'
-#' @returns an explanation of an Anova, with a step by step guide to how to code an Anova.
+#' @returns  a step by step guide to how to code an Anova.
 #' 
 #'
 #' @examples 
-#' # example code 
 #' HowToAnova()
+#'
+#' 
 #' 
 HowToAnova <- function()  {
-  cat("An Analysis of Variance, or ANOVA, is a statistical method used to compare means between three or more groups to test if the difference between groups is meaningful.\n", sep = "\n")
-  cat("To use an Anova, first consider what your categorical and numeric variables are. This will help you understand how to use the function")
-  cat("We will walk you through the steps of using an Anova!\n", sep = "\n")
-  cat("blah blah...")
+  cat("In order to run an ANOVA, you can use the function\n", 
+      "EasyAnova() that is provided in this package. In order to use a function, we must understand what its inputs are!", 
+      "In this package, the EasyAnova() function has the following inputs:\n", 
+      "EasyAnova(dependent.var, independent.var, dataset.name)\n", 
+      "For dependent.var, the function expects a numeric variable", 
+      "For independent.var, the function expects a categorical variable", 
+      "For dataset.name, the function expects the name of your dataset\n", 
+      "For example, you could run an Anova using our dataset pop_count, and the code would look like so:\n", 
+      "EasyAnova(Number_of_Fish, Location, pop_count)", 
+      "make sure to type in column names exactly, any mistypes may cause issues.\n", 
+      "We have included this information in these functions to make it more accessible to a first time learner, but if you are looking", 
+      "for more information in another package in the future you can run ?functionname() in your console, and information will pop up in your viewer!", sep = "\n")
 }

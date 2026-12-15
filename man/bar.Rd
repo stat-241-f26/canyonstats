@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyBar.R
 \name{bar}
 \alias{bar}
-\title{Title EasyBar}
+\title{EasyBar}
 \usage{
 bar(data, x, y, facet1, ...)
 }
@@ -15,8 +15,11 @@ bar(data, x, y, facet1, ...)
 
 \item{facet1}{quantitative variable you would like to group by}
 }
+\value{
+a bar plot which displays
+}
 \description{
-Title EasyBar
+EasyBar
 }
 \examples{
 bar(pop_count, Species, Number_of_Fish, Location)

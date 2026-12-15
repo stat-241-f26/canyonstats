@@ -6,6 +6,19 @@
 \usage{
 EasyAnova(dependent.var, independent.var, dataset.name)
 }
+\arguments{
+\item{dependent.var}{is the dependent variable. It must be numeric.}
+
+\item{independent.var}{is the independent variable, it must be a character or a factor. These would be the levels your treatment, for example, "lake" versus "pond" for location.}
+
+\item{dataset.name}{is the name of the data set you are using}
+}
+\value{
+the summary table for the model the Anova was performed on
+}
 \description{
 A function to guide new users in how to use an Anova, with built in suggestions and directions to other useful functions
+}
+\examples{
+EasyAnova(Number_of_Fish, Location, pop_count)
 }

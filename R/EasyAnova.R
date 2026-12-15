@@ -1,10 +1,15 @@
 
 #' A function to guide new users in how to use an Anova, with built in suggestions and directions to other useful functions
 #'
-#' @returns
+#' @param dependent.var is the dependent variable. It must be numeric.
+#' @param independent.var is the independent variable, it must be a character or a factor. These would be the levels your treatment, for example, "lake" versus "pond" for location.
+#' @param dataset.name is the name of the data set you are using
+#' 
+#' @returns the summary table for the model the Anova was performed on 
 #' @export
+#' 
 #'
-#' @examples
+#' @examples EasyAnova(Number_of_Fish, Location, pop_count)
 
 
 EasyAnova <- function(dependent.var, independent.var, dataset.name) {

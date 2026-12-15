@@ -28,7 +28,7 @@ Imports:
     base,
     dplyr,
     ggplot2
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2
 Suggests: 
     knitr,
     rmarkdown,

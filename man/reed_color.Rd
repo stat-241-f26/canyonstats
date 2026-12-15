@@ -2,10 +2,16 @@
 % Please edit documentation in R/reed_color.R
 \name{reed_color}
 \alias{reed_color}
-\title{Title}
+\title{Reed Color}
 \usage{
 reed_color(...)
 }
+\value{
+assigns color names to corresponding hex codes
+}
 \description{
-Title
+Establishes palette in named form for creation of reed palette function
+}
+\examples{
+reed_color()
 }
