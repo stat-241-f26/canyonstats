@@ -2,7 +2,7 @@
 % Please edit documentation in R/HowToAnova.R
 \name{HowToAnova}
 \alias{HowToAnova}
-\title{Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function}
+\title{HowToAnova}
 \usage{
 HowToAnova()
 }
@@ -10,7 +10,7 @@ HowToAnova()
 a step by step guide to how to code an Anova.
 }
 \description{
-Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function
+This function creates a text explanation of how to code the 'EasyAnova()' function for new users. It has no inputs.
 }
 \examples{
 HowToAnova()

@@ -19,7 +19,7 @@ EasyBar(dataset.name, x, y, facet1, ...)
 a bar plot which displays
 }
 \description{
-EasyBar creates a bar chart of a categorical variable with two or more groups, and a quantitative variable, and can also be faceted by another variable.
+EasyBar creates a bar chart of a categorical variable with two or more groups, and a quantitative variable, and can also be faceted by another variable. The function also provides text explanations of function inputs and functionality.
 }
 \examples{
 EasyBar(pop_count, Species, Number_of_Fish, Location)

@@ -10,7 +10,7 @@ HowToStandardDeviation()
 an explanation of how to use the code provided, and what standard deviation means. There are no inputs for this function.
 }
 \description{
-HowToStandardDeviation
+This function provides a text explanation what the standard deviation is and how to interpret it. It also includes details about what the function expects in terms of inputs.
 }
 \examples{
 HowToStandardDeviation() 

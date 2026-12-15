@@ -19,7 +19,7 @@ EasyHistogram(dataset.name, x, facet_by1, facet_by2, ...)
 faceted histogram
 }
 \description{
-This function creates a histogram of a quantitative variable. It can also be faceted by other categorical variables.
+This function creates a histogram of a quantitative variable. It can also be faceted by other categorical variables. The function also provides text explanations of of the function inputs.
 }
 \examples{
 EasyHistogram(pop_count, Number_of_Fish, Location, Species)

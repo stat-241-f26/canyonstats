@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyAnova.R
 \name{EasyAnova}
 \alias{EasyAnova}
-\title{A function to guide new users in how to use an Anova}
+\title{EasyAnova}
 \usage{
 EasyAnova(dependent.var, independent.var, dataset.name)
 }

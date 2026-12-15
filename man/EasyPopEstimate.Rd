@@ -16,7 +16,7 @@ EasyPopEstimate(marked, captured, recaptured, dataset.name)
 \item{dataset.name}{Name of dataset used}
 }
 \value{
-A numerical population estimate
+Returns a numerical population estimate
 }
 \description{
 This function uses the formula marked*captured/recaptured to estimate the population size based on total observations in each type of sample.

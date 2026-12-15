@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyScatterplot.R
 \name{EasyScatterplot}
 \alias{EasyScatterplot}
-\title{Create a scatterplot of data}
+\title{EasyScatterplot}
 \usage{
 EasyScatterplot(dataset.name, x, y, color.by)
 }
@@ -19,7 +19,7 @@ EasyScatterplot(dataset.name, x, y, color.by)
 a scatter plot of the data with points colored by a categorical variable
 }
 \description{
-This function allows users to create a scatterplot of
+This function allows users to create a scatter plot of their data, and color points by a categorical variable. It also generates text explanations and suggestions to guide users to use the correct inputs.
 }
 \examples{
 EasyScatterplot(Goose_data, longitude, latitude, species_guess)

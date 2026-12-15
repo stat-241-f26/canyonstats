@@ -2,15 +2,15 @@
 % Please edit documentation in R/ExplainAnova.R
 \name{ExplainAnova}
 \alias{ExplainAnova}
-\title{Title}
+\title{ExplainAnova}
 \usage{
 ExplainAnova()
 }
 \value{
-an explanation of how to interpret the results of an ANOVA, and assumptions that must be checked before deciding to use an ANOVA
+a text explanation of how to interpret the results of an Anova, and assumptions that must be checked before deciding to use an ANOVA
 }
 \description{
-Title
+This function creates a text explanation for how to interpret the results of an Anova, and points the user to further information.
 }
 \examples{
 ExplainAnova() There are no inputs for this function. 

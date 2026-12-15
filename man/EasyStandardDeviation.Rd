@@ -19,9 +19,8 @@ EasyStandardDeviation(dataset.name, categorical.var, numeric.var, na.rm)
 standard deviation of one or more groups
 }
 \description{
-EasyStandardDeviation
+This function allows the user to calculate the standard deviation of one or more groups. It provides text suggestions for other functions the user can run for clarity regarding input parameters and function functionality, as well as explanations of how to interpret the standard deviation.
 }
 \examples{
 EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
-
 }

@@ -1,4 +1,4 @@
-#' EasyHistogram creates a histogram of the variables you provide. 
+#' EasyHistogram 
 #' 
 #' This function creates a histogram of a quantitative variable. It can also be faceted by other categorical variables. The function also provides text explanations of of the function inputs.
 #'
