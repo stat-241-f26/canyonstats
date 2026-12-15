@@ -9,7 +9,6 @@
 #' @param ... 
 #'
 #' @returns faceted histogram
-#' @export
 #'
 #' @examples EasyHistogram(pop_count, Number_of_Fish, Location, Species)
 

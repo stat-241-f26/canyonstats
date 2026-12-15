@@ -9,11 +9,11 @@ pop_count <- readr::read_csv("data-raw/F26 Population Counts - ForJMP - F26 Popu
 #read in mark recap data
 mark_recap <- readr::read_csv("data-raw/F26_Mark Recap Class totals by day - Friday - F26_Mark Recap Class totals by day - Friday.csv")
 
-#pivot long form
-mark_recap <- tidyr::pivot_longer(mark_recap, 
-                    cols = c("Marked", "Captured", "Recaptured"), 
-                    names_to = "SampleType", 
-                    values_to = "Number of Fish") 
+mark_recap <- mark_recap |>
+  dplyr::mutate(Marked = as.numeric(Marked), 
+                Captured = as.numeric(Captured),
+                Recaptured = as.numeric(Recaptured))
+
 
 usethis::use_data(mark_recap, overwrite = TRUE)
 usethis::use_data(pop_count, overwrite = TRUE)
