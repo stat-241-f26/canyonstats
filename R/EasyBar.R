@@ -6,7 +6,7 @@
 #' @param x categorical variable with two or more groups
 #' @param y quantitative response variable
 #' @param facet1 quantitative variable you would like to group by 
-#' @param ... 
+#' @param ... additional inputs
 #'
 #' @returns a bar plot which displays 
 #' @export
