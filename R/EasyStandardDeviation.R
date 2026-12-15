@@ -1,10 +1,14 @@
 #' Title
-#'
-#' @returns
+#' @param data must be the name of your dataset
+#' @param categorical.var must be a categorical variable by which you would like to group your data
+#' @param numeric.var must be a numeric variable which you would like to calculate the standard deviation of
+#' @param na.rm expects either 'TRUE' or 'FALSE'
+#'  
+#' @returns standard deviation of one or more groups 
 #' @export
 #'
 #' @examples
-#' 
+#' EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
 #' 
 EasyStandardDeviation <- function (data, categorical.var, numeric.var, na.rm) {
   cat("Need help? You can run the code:\n",
@@ -25,7 +29,5 @@ EasyStandardDeviation <- function (data, categorical.var, numeric.var, na.rm) {
     dplyr::summarize(sd = sd({{numeric.var}}, na.rm = na.rm))
 }
 
-EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE) 
-#ok yay it works, example above^ 
-#this prints in the console now but will print a nice little thing if used in quarto :)
+ 
 

@@ -9,8 +9,8 @@
 #' @returns a bar plot which displays 
 #' @export
 #'
-#' @examples bar(pop_count, Species, Number_of_Fish, Location)
-bar <- function(data, x, y, facet1, ...) {
+#' @examples EasyBarchart(pop_count, Species, Number_of_Fish, Location)
+EasyBarchart <- function(data, x, y, facet1, ...) {
   ggplot2::ggplot(data = data, mapping = ggplot2::aes(x = {{x}}, y = {{y}}, fill = {{x}})) +
     ggplot2::geom_col() + 
     ggplot2::facet_wrap(ggplot2::vars({{facet1}})) + 
