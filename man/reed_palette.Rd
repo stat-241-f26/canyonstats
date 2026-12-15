@@ -12,7 +12,13 @@ reed_palette(palette = "main", ...)
 the palette, which is named "main", or a subset of 2 colors from the orchard,
 which is named "highlight"}
 }
+\value{
+a named list of colors and associated hex codes
+}
 \description{
 Color palette using hex codes extracted from photos of Reed Canyon across the
 seasons
+}
+\examples{
+reed_palette("main")
 }
