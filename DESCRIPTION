@@ -1,11 +1,22 @@
 Package: pkgDemo
-Title: What the Package Does (One Line, Title Case)
+Title: Simplified and thoroughly explained statistical tests for R beginners
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Ida", "Landecker", , "idajkl@gmail.com", role = c("aut", "cre"))
+    person("Panya", "Cao", , "panyacao111@gmail.com", role = "aut"))
+Description: (Package name) is a set of tools for students new to both R Studio 
+and statistical methods in biology. It is modeled after Reed's Biology 101 course, 
+with the hope of helping students experience a streamlined transition from using 
+the software JMP to proficiency in R. It uses simplified functions to create
+histogram, bar, and scatter plots for initial data exploration, as well as 
+anova, confidence interval, and standard deviation functions. These "Easy" functions
+are paired with "HowTo" functions, which print explainations to walk students 
+through the steps and motivation behind each statistical method. Since the package
+is inspired by the Reed biology experience, it includes data collected by 
+Bio 101 students on Stickleback populations and an Inaturalist-sourced dataset on 
+geese. Plots made using this package can be personalized with a Reed Canyon inspired
+color palette, with hex codes extracted from images of the canyon. 
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Depends: 
@@ -15,5 +26,8 @@ Imports:
     ggplot2
 Config/roxygen2/version: 8.1.0
 Suggests: 
+    knitr,
+    rmarkdown,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
+VignetteBuilder: knitr
