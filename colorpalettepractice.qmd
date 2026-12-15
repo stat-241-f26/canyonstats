@@ -4,10 +4,14 @@ format: html
 ---
 
 ```{r}
-EasyBarchart(pop_count, Species, Number_of_Fish, Location)
+EasyScatterplot(Goose_data, longitude,latitude, species_guess)+ 
+  scale_fill_reed(palette = "main", direction = 1)
 
 
 ```
+
+
+
 
 ```{r}
 

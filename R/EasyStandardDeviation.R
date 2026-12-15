@@ -7,8 +7,7 @@
 #' @returns standard deviation of one or more groups 
 #' @export
 #'
-#' @examples
-#' EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
+#' @examples EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
 #' 
 EasyStandardDeviation <- function (dataset.name, categorical.var, numeric.var, na.rm) {
   cat("Need help? You can run the code:\n",

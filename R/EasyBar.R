@@ -9,9 +9,10 @@
 #' @returns a bar plot which displays 
 #' @export
 #'
-#' @examples EasyBarchart(pop_count, Species, Number_of_Fish, Location)
-EasyBarchart <- function(dataset.name, x, y, facet1, ...) {
-  cat("This function expects a categorical variable for the x input, and a", 
+#' @examples EasyBar(pop_count, Species, Number_of_Fish, Location)
+#'
+EasyBar <- function(dataset.name, x, y, facet1, ...) {
+  cat("This function creates a barchart. It expects a categorical variable for the x input, and a", 
       "numeric input for the y. The input for\n", 
       "facet1\n", 
       "will separate the graph by the variable you input. For example, if you were to create",
