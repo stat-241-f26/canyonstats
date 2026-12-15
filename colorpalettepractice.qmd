@@ -4,7 +4,7 @@ format: html
 ---
 
 ```{r}
-HowToAnova()
+EasyBarchart(pop_count, Species, Number_of_Fish, Location)
 
 
 ```
