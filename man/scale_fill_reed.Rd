@@ -7,9 +7,7 @@
 scale_fill_reed(palette = "main", direction = 1, ...)
 }
 \arguments{
-\item{palette}{a named list of hex codes that is grouped into all colors in
-the palette, which is named "main", or a subset of 2 colors from the orchard,
-which is named "highlight"}
+\item{palette}{argument which determines whether the function will use all colors in the palette, or a subset of two colors. The two available color palettes are "main" (all colors), and "highlight" (only purple and green)}
 
 \item{direction}{value which controls the order in which colors are mapped to
 the data}
@@ -18,7 +16,7 @@ the data}
 a usable argument for addition to ggplots
 }
 \description{
-color palette inspired by the Reed canyon that can be manually added for ggplot2 functions
+A color palette inspired by the Reed canyon that can be manually added for ggplot2 functions
 }
 \examples{
 pop_count |>

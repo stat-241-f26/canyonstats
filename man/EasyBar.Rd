@@ -2,7 +2,7 @@
 % Please edit documentation in R/EasyBar.R
 \name{EasyBar}
 \alias{EasyBar}
-\title{EasyBar creates a bar chart of the variables you provide}
+\title{EasyBar}
 \usage{
 EasyBar(dataset.name, x, y, facet1, ...)
 }
