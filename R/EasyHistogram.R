@@ -1,4 +1,4 @@
-#' Title EasyHistogram
+#' EasyHistogram
 #'
 #' @param dataset.name name of the dataset used in the function
 #' @param x quantitative variable you would like to see the distribution of 

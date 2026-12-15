@@ -4,9 +4,7 @@ format: html
 ---
 
 ```{r}
-EasyScatterplot(Goose_data, longitude,latitude, species_guess)+ 
-  scale_fill_reed(palette = "main", direction = 1)
-
+HowToStandardDeviation()
 
 ```
 
