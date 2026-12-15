@@ -1,5 +1,5 @@
 
-#' A function to guide new users in how to use an Anova
+#' EasyAnova
 #' 
 #' This function performs an Anova on the data provided, with easy examples and easy directions the user can follow to find more information about how to use the function.
 #'

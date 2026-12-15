@@ -1,6 +1,7 @@
-#' Create a scatterplot of data 
+#' EasyScatterplot
 #' 
-#' This function allows users to create a scatterplot of 
+#' This function allows users to create a scatter plot of their data, and color points by a categorical variable. It also generates text explanations and suggestions to guide users to use the correct inputs.
+#'  
 #' @param dataset.name should be the name of the dataset you will be using
 #' @param x expects a quantitative variable 
 #' @param y expects a quantitative variable

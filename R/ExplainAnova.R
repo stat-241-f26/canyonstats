@@ -1,6 +1,8 @@
-#' Title
+#' ExplainAnova
 #' 
-#' @returns an explanation of how to interpret the results of an ANOVA, and assumptions that must be checked before deciding to use an ANOVA
+#' This function creates a text explanation for how to interpret the results of an Anova, and points the user to further information.
+#' 
+#' @returns a text explanation of how to interpret the results of an Anova, and assumptions that must be checked before deciding to use an ANOVA
 #' @export
 #'
 #' @examples ExplainAnova() There are no inputs for this function. 

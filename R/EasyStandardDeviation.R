@@ -1,4 +1,7 @@
 #' EasyStandardDeviation
+#' 
+#' This function allows the user to calculate the standard deviation of one or more groups. It provides text suggestions for other functions the user can run for clarity regarding input parameters and function functionality, as well as explanations of how to interpret the standard deviation. 
+#' 
 #' @param dataset.name must be the name of your dataset
 #' @param categorical.var must be a categorical variable by which you would like to group your data
 #' @param numeric.var must be a numeric variable which you would like to calculate the standard deviation of

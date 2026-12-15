@@ -1,10 +1,10 @@
-
-
-#' Get an easy explanation how to code an ANOVA in R using the 'EasyAnova()' function
+#' HowToAnova
+#'
+#'This function creates a text explanation of how to code the 'EasyAnova()' function for new users. It has no inputs. 
 #'
 #' @returns  a step by step guide to how to code an Anova.
 #' 
-#'
+#' @export
 #' @examples 
 #' HowToAnova()
 #'
