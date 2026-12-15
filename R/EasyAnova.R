@@ -18,7 +18,7 @@ EasyAnova <- function(dependent.var, independent.var, dataset.name) {
   cat("Confused about something? You can run the function\n",
   "HowToAnova()\n", 
   "This function will print an explaination of how to use the code.", 
-  "If you want to know more about how an ANOVA works mathematically, and guidence", 
+  "If you want to know more about how an ANOVA works mathematically, and guidance", 
   "on how to interpret your results, run:\n", 
   "ExplainAnova()\n", 
   "If you want to know more about how to use the code and need guidance, run:\n",
