@@ -1,11 +1,11 @@
-#' Title
+#' Reed Color
+#' 
+#' Establishes palette in named form for creation of reed palette function
 #'
-#' @param ... 
-#'
-#' @returns
+#' @returns assigns color names to corresponding hex codes
 #' @export
 #'
-#' @examples
+#' @examples reed_color()
 reed_color <- function(...) {
   
   reed_colors <- c(
@@ -26,3 +26,4 @@ reed_color <- function(...) {
   
   reed_colors[cols]
 }
+

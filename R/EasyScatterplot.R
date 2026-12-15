@@ -19,4 +19,4 @@ EasyScatterplot <- function (data, x, y) {
       geom_point()}
 
 
-EasyScatterplot()
+
