@@ -2,7 +2,7 @@
 % Please edit documentation in R/scale_fill_reed.R
 \name{scale_fill_reed}
 \alias{scale_fill_reed}
-\title{Scale for manually adding fill colors to ggplot}
+\title{Scale_fill_reed}
 \usage{
 scale_fill_reed(palette = "main", direction = 1, ...)
 }
@@ -14,6 +14,17 @@ which is named "highlight"}
 \item{direction}{value which controls the order in which colors are mapped to
 the data}
 }
+\value{
+a usable argument for addition to ggplots
+}
 \description{
-Scale for manually adding fill colors to ggplot
+color palette inspired by the Reed canyon that can be manually added for ggplot2 functions
+}
+\examples{
+pop_count |>
+ggplot2::ggplot(ggplot2::aes(x = Location, y = Number_of_Fish, fill = Location )) +
+ggplot2::geom_col() +
+scale_fill_reed(palette = "main", direction = 1) + 
+ggplot2::labs(title = "The number of fish observed") +
+ggplot2::theme_bw()
 }

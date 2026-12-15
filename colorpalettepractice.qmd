@@ -132,10 +132,17 @@ reed_palette("main")
 
 
 pop_count |>
-  ggplot2::ggplot(ggplot2::aes(x = Location, y = `Number of Fish`, fill = Location )) +
+  ggplot2::ggplot(ggplot2::aes(x = Location, y = `Number_of_Fish`, fill = Location )) +
   ggplot2::geom_col() +
   scale_fill_reed(palette = "main", direction = 1) + 
   ggplot2::labs(title = "The count of each species of fish") +
   ggplot2::theme_bw()
+
+pop_count |>
+  ggplot2::ggplot(ggplot2::aes(x = Location, y = Number_of_Fish, fill = reed_palette(palette = "main"))) +
+  ggplot2::geom_col() +
+  ggplot2::labs(title = "The count of each species of fish") +
+  ggplot2::theme_bw()
+
 
 ```
