@@ -47,30 +47,47 @@ This is a basic example using the Anova function, which prompts two additional
 functions:
 
 ```{r example}
+<<<<<<< HEAD
 library(canyonstats)
   
+=======
+>>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
 EasyAnova(Number_of_Fish, Location, pop_count)
 
 ```
 
 
+<<<<<<< HEAD
 
 This package shows you how to make a couple different kinds of plots, for easy
 data visualization:
+=======
+>>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
 
 ```{r pressure, echo = FALSE}
 EasyScatterplot(Goose_data, longitude, latitude, species_guess)
 ```
 
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
+
 
 
 ## About the data
 
+<<<<<<< HEAD
 Data were collected and made available by Sam Fey's Bio 101 students and INaturalist
 
 The canyonstats package contains three datasets. 
 
+=======
+Data were collected and made available by the Reed College Intro Bio course professors.
+
+The canyonstats package contains three datasets. 
+
+```{r showdata}
+#library(canyonstats)
+data(package = 'canyonstats')
+``` 
+>>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
 
 One is called `pop_count`, and is the number of fish (stickleback or other) 
 observed at each study site in the reed lake and pond. This data was provided by 

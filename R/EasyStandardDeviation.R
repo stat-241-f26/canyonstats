@@ -25,7 +25,7 @@ EasyStandardDeviation <- function (dataset.name, categorical.var, numeric.var, n
     dplyr::pull({{ numeric.var }})
     stopifnot(is.numeric(num_col))
   
-  data|>
+  dataset.name|>
     dplyr::group_by({{categorical.var}})|>
     dplyr::summarize(sd = sd({{numeric.var}}, na.rm = na.rm))
 }
