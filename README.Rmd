@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# (Package Name)
+# canyonstats
 
 <!-- badges: start -->
 <!-- badges: end -->
@@ -47,35 +47,28 @@ This is a basic example using the Anova function, which prompts two additional
 functions:
 
 ```{r example}
+EasyAnova(Number_of_Fish, Location, pop_count)
 
 ```
 
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
-```{r cars}
-summary(cars)
-```
-
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
 
 ```{r pressure, echo = FALSE}
 plot(pressure)
 ```
 
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
+
 
 
 ## About the data
 
-Data were collected and made available by [Dr. Kristen Gorman](https://www.uaf.edu/cfos/people/faculty/detail/kristen-gorman.php) and the [Palmer Station, Antarctica LTER](https://pallter.marine.rutgers.edu/), a member of the [Long Term Ecological Research Network](https://lternet.edu/). 
+Data were collected and made available by the Reed College Intro Bio course professors.
 
-The palmerpenguins package contains two datasets. 
+The canyonstats package contains three datasets. 
 
 ```{r showdata}
-#library(package name)
-data(package = 'palmerpenguins')
+#library(canyonstats)
+data(package = 'canyonstats')
 ``` 
 
 One is called `pop_count`, and is the number of fish (stickleback or other) 
