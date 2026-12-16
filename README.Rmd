@@ -18,38 +18,82 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of canyonstats is to ...
+The goal of (package name) is to provide an approachable introduction 
+    R Studio and statistical methods in biology. It is modeled after Reed's 
+    Biology 101 course, with the hope of helping students experience a 
+    streamlined transition from using the software JMP to proficiency in R. 
+    It uses simplified functions to perform initial data exploration, as well 
+    as learn how to apply ANOVA and standard deviation functions. Since the 
+    package is inspired by the Reed biology experience, it includes data 
+    collected by Bio 101 students on Stickleback populations and an 
+    Inaturalist-sourced dataset on geese. Plots made using this package can be 
+    personalized with a Reed Canyon inspired color palette, with hex codes 
+    extracted from images of the canyon. 
 
 ## Installation
 
-You can install the development version of canyonstats from [GitHub](https://github.com/) with:
+You can install the development version of pkgDemo from [GitHub](https://github.com/) with:
 
 ``` r
-# install.packages("pak")
+# install.packages("canyonstats")
 pak::pak("stat-241-f26/rPkgGrp1")
 ```
 
 ## Example
 
-This is a basic example which shows you how to solve a common problem:
+This is a basic example using the Anova function, which prompts two additional
+functions:
 
 ```{r example}
+
 library(canyonstats)
-## basic example code
+EasyAnova(Number_of_Fish, Location, pop_count)
+
 ```
 
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
-```{r cars}
-summary(cars)
-```
 
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
+This package shows you how to make a couple different kinds of plots, for easy
+data visualization:
 
 ```{r pressure, echo = FALSE}
-plot(pressure)
+EasyScatterplot(Goose_data, longitude, latitude, species_guess)
 ```
 
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
+
+
+
+## About the data
+
+Data were collected and made available by Sam Fey's Bio 101 students and INaturalist
+
+The canyonstats package contains three datasets. 
+
+
+Data were collected and made available by the Reed College Intro Bio course professors.
+
+The canyonstats package contains three datasets. 
+
+The first dataset is pop_count, a dataset consisting of counts of stickleback
+observed in the Reed canyon and pond.
+
+```{r}
+head(pop_count)
+``` 
+
+The second dataset is the mark_recap dataset. This is data from a mark
+and recapture experiment conducted yearly by Bio 101 students in the canyon
+to estimate stickleback populations:
+
+```{r}
+head(mark_recap)
+```
+
+
+The third dataset contains observations pulled from INaturalist by Panya Cao 
+about observed geese species in the area:
+
+```{r}
+head(Goose_data)
+```
+

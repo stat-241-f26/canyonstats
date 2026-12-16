@@ -7,47 +7,127 @@
 
 <!-- badges: end -->
 
-The goal of canyonstats is to …
+The goal of (package name) is to provide an approachable introduction R
+Studio and statistical methods in biology. It is modeled after Reed’s
+Biology 101 course, with the hope of helping students experience a
+streamlined transition from using the software JMP to proficiency in R.
+It uses simplified functions to perform initial data exploration, as
+well as learn how to apply ANOVA and standard deviation functions. Since
+the package is inspired by the Reed biology experience, it includes data
+collected by Bio 101 students on Stickleback populations and an
+Inaturalist-sourced dataset on geese. Plots made using this package can
+be personalized with a Reed Canyon inspired color palette, with hex
+codes extracted from images of the canyon.
 
 ## Installation
 
-You can install the development version of canyonstats from
+You can install the development version of pkgDemo from
 [GitHub](https://github.com/) with:
 
 ``` r
-# install.packages("pak")
+# install.packages("canyonstats")
 pak::pak("stat-241-f26/rPkgGrp1")
 ```
 
 ## Example
 
-This is a basic example which shows you how to solve a common problem:
+This is a basic example using the Anova function, which prompts two
+additional functions:
 
 ``` r
+
 library(canyonstats)
-## basic example code
+EasyAnova(Number_of_Fish, Location, pop_count)
+#> Confused about something? You can run the function
+#> 
+#> HowToAnova()
+#> 
+#> This function will print an explaination of how to use the code.
+#> If you want to know more about how an ANOVA works mathematically, and guidance
+#> on how to interpret your results, run:
+#> 
+#> ExplainAnova()
+#> 
+#> If you want to know more about how to use the code and need guidance, run:
+#> 
+#> HowToAnova()
+#>             Df Sum Sq Mean Sq F value Pr(>F)
+#> Location     1   9571    9571   1.356  0.252
+#> Residuals   34 239918    7056
 ```
 
-What is special about using `README.Rmd` instead of just `README.md`?
-You can include R chunks like so:
+This package shows you how to make a couple different kinds of plots,
+for easy data visualization:
 
-``` r
-summary(cars)
-#>      speed           dist       
-#>  Min.   : 4.0   Min.   :  2.00  
-#>  1st Qu.:12.0   1st Qu.: 26.00  
-#>  Median :15.0   Median : 36.00  
-#>  Mean   :15.4   Mean   : 42.98  
-#>  3rd Qu.:19.0   3rd Qu.: 56.00  
-#>  Max.   :25.0   Max.   :120.00
-```
-
-You’ll still need to render `README.Rmd` regularly, to keep `README.md`
-up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
+    #> This function creates a scatterplot. It expects numeric variables for the x and y inputs.
+    #> 
+    #> You can color the points by another categorical variable as well, if it would add clarity to your graph.
+    #> 
+    #> You can run the following code for an example graph:
+    #> 
+    #> EasyScatterplot(Goose_data, longitude, latitude, species_guess)
+    #> 
+    #> Try running the code for an example!
 
 <img src="man/figures/README-pressure-1.png" width="100%" />
 
-In that case, don’t forget to commit and push the resulting figure
-files, so they display on GitHub and CRAN.
+## About the data
+
+Data were collected and made available by Sam Fey’s Bio 101 students and
+INaturalist
+
+The canyonstats package contains three datasets.
+
+Data were collected and made available by the Reed College Intro Bio
+course professors.
+
+The canyonstats package contains three datasets.
+
+The first dataset is pop_count, a dataset consisting of counts of
+stickleback observed in the Reed canyon and pond.
+
+``` r
+head(pop_count)
+#> # A tibble: 6 × 4
+#>   Site  Location Species     Number_of_Fish
+#>   <chr> <chr>    <chr>                <dbl>
+#> 1 L-1   Lake     Stickleback             70
+#> 2 L-2   Lake     Stickleback            119
+#> 3 L-3   Lake     Stickleback            123
+#> 4 L-4   Lake     Stickleback             19
+#> 5 L-5   Lake     Stickleback            106
+#> 6 L-6   Lake     Stickleback             39
+```
+
+The second dataset is the mark_recap dataset. This is data from a mark
+and recapture experiment conducted yearly by Bio 101 students in the
+canyon to estimate stickleback populations:
+
+``` r
+head(mark_recap)
+#> # A tibble: 6 × 4
+#>   Site  Marked Captured Recaptured
+#>   <chr>  <dbl>    <dbl>      <dbl>
+#> 1 P-1       80       14          1
+#> 2 P-2        2        9          1
+#> 3 P-3       65        8          2
+#> 4 P-4       80       24          4
+#> 5 P-5       78        7          2
+#> 6 P-6       68       23          3
+```
+
+The third dataset contains observations pulled from INaturalist by Panya
+Cao about observed geese species in the area:
+
+``` r
+head(Goose_data)
+#> # A tibble: 6 × 6
+#>   scientific_name   latitude longitude common_name              id species_guess
+#>   <chr>                <dbl>     <dbl> <chr>                 <dbl> <chr>        
+#> 1 Branta hutchinsii     45.5     -123. Cackling Goose       4.16e8 Cackling Goo…
+#> 2 Branta hutchinsii     45.5     -123. Cackling Goose       4.14e8 Cackling Goo…
+#> 3 Branta hutchinsii     45.5     -123. Cackling Goose       4.14e8 Cackling Goo…
+#> 4 Anser albifrons       45.5     -123. Greater White-front… 4.12e8 Greater Whit…
+#> 5 Branta hutchinsii     45.5     -123. Cackling Goose       4.10e8 <NA>         
+#> 6 Branta hutchinsii     45.5     -123. Cackling Goose       4.05e8 Cackling Goo…
+```
