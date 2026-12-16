@@ -21,6 +21,9 @@ Returns a numerical population estimate
 \description{
 This function uses the formula marked*captured/recaptured to estimate the population size based on total observations in each type of sample.
 }
+\details{
+Note that this function can only be used with "wide" form data. You will need one column each for mark, capture, and recapture counts
+}
 \examples{
 EasyPopEstimate(marked = Marked, captured = Captured, recaptured = Recaptured, dataset.name = mark_recap)
 }

@@ -1,8 +1,8 @@
-Package: pak
+Package: canyonstats
 Title: Simplified and thoroughly explained statistical tests for R beginners
 Version: 0.0.0.9000
-Authors@R: 
-    person("Ida", "Landecker", , "idajkl@gmail.com", role = c("aut", "cre"))
+Authors@R: c(
+    person("Ida", "Landecker", , "idajkl@gmail.com", role = c("aut", "cre")),
     person("Panya", "Cao", , "panyacao111@gmail.com", role = "aut"))
 Description: (Package name) is a set of tools for students new to 
     both R Studio and statistical methods in biology. 

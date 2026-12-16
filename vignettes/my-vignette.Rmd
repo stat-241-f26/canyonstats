@@ -3,10 +3,14 @@ title: "my-vignette"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{my-vignette}
-  %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
+  %\VignetteEngine{knitr::rmarkdown}
+editor_options: 
+  chunk_output_type: inline
 ---
 
+
+The goal of this vignette is to walk through the various functions available in the package canyonstats. 
 ```{r, include = FALSE}
 knitr::opts_chunk$set(
   collapse = TRUE,
@@ -17,3 +21,74 @@ knitr::opts_chunk$set(
 ```{r setup}
 library(pkgDemo)
 ```
+
+The first step in working through your data analysis is some initial data 
+exploration. This can teach you about variation in your data, decide what 
+statistical tests to run, and consider the meaning of any outliers. 
+
+A histogram is a good way to get a sense for the spread of the data. 
+With the EasyHistogram function from this package, you can look at the spread of
+all your data at once, or easily split it up by other categories (ie. Species
+or study location)
+
+All you have to do is list your dataset, your variable of interest, and any
+other variables you want to categorize by, in that order. 
+```{r}
+EasyHistogram(pop_count, Number_of_Fish, Location, Species)
+```
+A bar chart can help you see the counts of your raw data. For example, how many
+total fish were counted in each of two study locations? 
+
+```{r}
+EasyBar(pop_count, Species, Number_of_Fish, Location)
+```
+
+A scatter
+
+Using the EasyAnova function, users can easily run an ANOVA using their 
+own data or the data provided. This example uses the population count data 
+included in the package. 
+```{r}
+EasyAnova(Number_of_Fish, Location, pop_count)
+```
+
+For more help implementing our EasyAnova() function, you can get a step-by-step
+guide by running:
+```{r}
+HowToAnova()
+```
+
+The output table of EasyAnova() can mean little to those unfamiliar with ANOVA or 
+other statistical tests. If you'd like more information on interpreting the 
+results of the test, you can run:
+```{r}
+ExplainAnova()
+```
+
+Along with an ANOVA, our package can also teach you how to find the standard
+deviation in your data
+```{r}
+EasyStandardDeviation(pop_count, Location, Number_of_Fish, TRUE)
+```
+```{r}
+HowToStandardDeviation()
+```
+Using a common technique in field biology, we can estimate the population size 
+using this formula: M*C/R
+
+M: number of animals marked in first capture,
+C: number animals in second capture, and
+R: number of marked animals in second capture.
+
+The function will give an output that is a numerical estimate of the population 
+size.
+
+```{r}
+EasyPopEstimate(marked = Marked, captured = Captured, recaptured = Recaptured, dataset.name = mark_recap)
+```
+
+```{r}
+HowToPopEstimate()
+```
+
+

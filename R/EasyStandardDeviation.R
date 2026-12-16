@@ -22,9 +22,8 @@ EasyStandardDeviation <- function (dataset.name, categorical.var, numeric.var, n
   stopifnot(is.factor(cat_col) || is.character(cat_col)) 
   
   num_col <- dataset.name|>
-    dplyr::pull({{ numeric.var }})|>
-    is.numeric() 
-  stopifnot(num_col)
+    dplyr::pull({{ numeric.var }})
+    stopifnot(is.numeric(num_col))
   
   data|>
     dplyr::group_by({{categorical.var}})|>

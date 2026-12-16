@@ -33,6 +33,5 @@ ExplainAnova <- function()  {
   "6.If you are running your ANOVA on more than two levels of your categorical variable (ie. more than two treatment groups),", 
   "you will need a follow-up test. A commonly used follow up, or Post-Hoc test, is Tukey’s HSD. An Anova will only tell you that", 
   "there is or is not significant difference, but will not tell you which groups the significant difference is between.\n", 
-  "for more information on running a Tukey's HSD, run\n", 
   "HowToTukeys",sep = "\n")
 }

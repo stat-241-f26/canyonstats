@@ -6,6 +6,8 @@
 #' @param captured Name of column with number of organisms captured
 #' @param recaptured Name of column with number of organisms recaptured
 #' @param dataset.name Name of dataset used
+#' 
+#' @details Note that this function can only be used with "wide" form data. You will need one column each for mark, capture, and recapture counts
 #'
 #' @returns Returns a numerical population estimate 
 #' 
