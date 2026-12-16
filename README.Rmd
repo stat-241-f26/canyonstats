@@ -1,7 +1,5 @@
 ---
 output: github_document
-editor_options: 
-  chunk_output_type: inline
 ---
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
@@ -20,21 +18,11 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of (package name) is to provide an approachable introduction 
-    R Studio and statistical methods in biology. It is modeled after Reed's 
-    Biology 101 course, with the hope of helping students experience a 
-    streamlined transition from using the software JMP to proficiency in R. 
-    It uses simplified functions to perform initial data exploration, as well 
-    as learn how to apply ANOVA and standard deviation functions. Since the 
-    package is inspired by the Reed biology experience, it includes data 
-    collected by Bio 101 students on Stickleback populations and an 
-    Inaturalist-sourced dataset on geese. Plots made using this package can be 
-    personalized with a Reed Canyon inspired color palette, with hex codes 
-    extracted from images of the canyon. 
+The goal of canyonstats is to ...
 
 ## Installation
 
-You can install the development version of pkgDemo from [GitHub](https://github.com/) with:
+You can install the development version of canyonstats from [GitHub](https://github.com/) with:
 
 ``` r
 # install.packages("pak")
@@ -43,72 +31,25 @@ pak::pak("stat-241-f26/rPkgGrp1")
 
 ## Example
 
-This is a basic example using the Anova function, which prompts two additional
-functions:
+This is a basic example which shows you how to solve a common problem:
 
 ```{r example}
-<<<<<<< HEAD
 library(canyonstats)
-  
-=======
->>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
-EasyAnova(Number_of_Fish, Location, pop_count)
-
+## basic example code
 ```
 
+What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
-<<<<<<< HEAD
+```{r cars}
+summary(cars)
+```
 
-This package shows you how to make a couple different kinds of plots, for easy
-data visualization:
-=======
->>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
+You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
+
+You can also embed plots, for example:
 
 ```{r pressure, echo = FALSE}
-EasyScatterplot(Goose_data, longitude, latitude, species_guess)
+plot(pressure)
 ```
 
-
-
-
-## About the data
-
-<<<<<<< HEAD
-Data were collected and made available by Sam Fey's Bio 101 students and INaturalist
-
-The canyonstats package contains three datasets. 
-
-=======
-Data were collected and made available by the Reed College Intro Bio course professors.
-
-The canyonstats package contains three datasets. 
-
-```{r showdata}
-#library(canyonstats)
-data(package = 'canyonstats')
-``` 
->>>>>>> a026af0038fd67add81d844639ca38e9ef511a54
-
-One is called `pop_count`, and is the number of fish (stickleback or other) 
-observed at each study site in the reed lake and pond. This data was provided by 
-Sam Fey.
-
-```{r example-pop_count}
-head(pop_count)
-```
-
-
-The second dataset is `mark_recap`, and contains the number of fish marked, 
-captured, and recaptured at each study site. This data was provided by Sam Fey
-
-```{r example-mark_recap}
-head(mark_recap)
-```
-
-The third dataset is goose species and the latitude and longitude at which they
-were observed. This data was pulled by Panya from Inaturalist. 
-
-```{r}
-head(Goose_data)
-```
-
+In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
