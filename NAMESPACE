@@ -2,6 +2,7 @@
 
 export(EasyAnova)
 export(EasyBar)
+export(EasyHistogram)
 export(EasyPopEstimate)
 export(EasyScatterplot)
 export(EasyStandardDeviation)

@@ -2,7 +2,7 @@
 % Please edit documentation in R/scale_fill_reed.R
 \name{scale_fill_reed}
 \alias{scale_fill_reed}
-\title{Scale_fill_reed}
+\title{scale_fill_reed}
 \usage{
 scale_fill_reed(palette = "main", direction = 1, ...)
 }

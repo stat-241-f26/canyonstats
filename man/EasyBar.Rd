@@ -13,6 +13,8 @@ EasyBar(dataset.name, x, y, facet1, ...)
 
 \item{facet1}{quantitative variable you would like to group by}
 
+\item{...}{additional inputs}
+
 \item{data}{name of the data set to be used in the function}
 }
 \value{

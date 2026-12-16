@@ -14,6 +14,8 @@ EasyHistogram(dataset.name, x, facet_by1, facet_by2, ...)
 \item{facet_by1}{categorical variable you would like to group by}
 
 \item{facet_by2}{second categorical variable you would like to group by}
+
+\item{...}{additional inputs}
 }
 \value{
 faceted histogram
