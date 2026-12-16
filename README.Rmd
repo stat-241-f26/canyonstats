@@ -15,7 +15,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# (Package Name)
+# canyonstats
 
 <!-- badges: start -->
 <!-- badges: end -->
@@ -47,21 +47,19 @@ This is a basic example using the Anova function, which prompts two additional
 functions:
 
 ```{r example}
+library(canyonstats)
+  
+EasyAnova(Number_of_Fish, Location, pop_count)
 
 ```
 
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
 
-```{r cars}
-summary(cars)
-```
 
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
+This package shows you how to make a couple different kinds of plots, for easy
+data visualization:
 
 ```{r pressure, echo = FALSE}
-plot(pressure)
+EasyScatterplot(Goose_data, longitude, latitude, species_guess)
 ```
 
 In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.
@@ -69,28 +67,31 @@ In that case, don't forget to commit and push the resulting figure files, so the
 
 ## About the data
 
-Data were collected and made available by [Dr. Kristen Gorman](https://www.uaf.edu/cfos/people/faculty/detail/kristen-gorman.php) and the [Palmer Station, Antarctica LTER](https://pallter.marine.rutgers.edu/), a member of the [Long Term Ecological Research Network](https://lternet.edu/). 
+Data were collected and made available by Sam Fey's Bio 101 students and INaturalist
 
-The palmerpenguins package contains two datasets. 
+The canyonstats package contains three datasets. 
 
-```{r showdata}
-#library(package name)
-data(package = 'palmerpenguins')
-``` 
 
 One is called `pop_count`, and is the number of fish (stickleback or other) 
-observed at each study site in the reed lake and pond. 
+observed at each study site in the reed lake and pond. This data was provided by 
+Sam Fey.
 
-```{r example-penguins}
-#head(pop_count)
+```{r example-pop_count}
+head(pop_count)
 ```
 
 
 The second dataset is `mark_recap`, and contains the number of fish marked, 
-captured, and recaptured at each study site.
+captured, and recaptured at each study site. This data was provided by Sam Fey
 
-```{r example-penguins-raw}
-#head(mark_recap)
+```{r example-mark_recap}
+head(mark_recap)
 ```
 
+The third dataset is goose species and the latitude and longitude at which they
+were observed. This data was pulled by Panya from Inaturalist. 
+
+```{r}
+head(Goose_data)
+```
 
